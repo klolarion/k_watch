@@ -20,7 +20,7 @@ COPY frontend/ ./
 RUN npm run build
 
 # Final stage. The Go binary is static, so this image only needs CA certificates.
-FROM alpine:3.24
+FROM alpine:3.25
 LABEL org.opencontainers.image.source="https://github.com/klolarion/k_watch" \
       org.opencontainers.image.description="Namespace map for one Kubernetes cluster" \
       org.opencontainers.image.licenses="Apache-2.0"
